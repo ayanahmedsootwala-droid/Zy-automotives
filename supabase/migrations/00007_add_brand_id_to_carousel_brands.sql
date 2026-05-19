@@ -1,0 +1,1 @@
+ALTER TABLE carousel_brands ADD COLUMN brand_id uuid REFERENCES car_brands(id) ON DELETE SET NULL;

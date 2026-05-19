@@ -1,0 +1,15 @@
+{
+  "version": "v56",
+  "generated": "2026-05-19T19:19:36.578Z",
+  "totalFiles": 177,
+  "description": "XYZ Automobiles — Complete Source Code",
+  "includes": [
+    "src/**  (all TypeScript / TSX / CSS / d.ts)",
+    "supabase/functions/**  (edge functions)",
+    "supabase/migrations/**  (all SQL migrations)",
+    "supabase/config.toml",
+    "scripts/**",
+    "public/manifest.json, sw.js, favicon.png",
+    "Root: package.json, tsconfig*, vite.config*, tailwind, postcss, biome, index.html, README, .gitignore"
+  ]
+}
