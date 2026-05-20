@@ -95,7 +95,7 @@ export default function StatsSection() {
                 i === 0 && 'delay-100',
                 i === 1 && 'delay-200',
                 i === 2 && 'delay-300',
-                i === 3 && 'delay-[400ms]',
+                i === 3 && 'delay-500',
               )}
             >
               <div className={cn('w-10 h-10 rounded-full bg-white/6 flex items-center justify-center', color)}>
